@@ -1,0 +1,35 @@
+body {
+    background-color: aqua;
+    margin: 20px;
+    font-family: Arial, Helvetica,  Tahoma, sans-serif;
+    
+}
+
+.surati {
+    width: 150px;
+
+}
+
+.card {
+    
+    width: 400px;
+    background: #22577A;
+    border-radius: 12px;
+    padding: 20px;
+    display: flex;
+    margin: 0 auto;
+    justify-content: space-around;
+    text-align: center;
+    border-bottom: 12px solid #38A3A5;
+    color: black;
+}
+
+.card:hover{
+   transform: scale(1.05);
+  box-shadow: 0 0 20px rgba(0,255,255,0.5);
+}
+
+
+.italic {
+    font-style: italic;
+}
